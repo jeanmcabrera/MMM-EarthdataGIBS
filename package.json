@@ -1,0 +1,14 @@
+{
+  "name": "mmm-earthdatagibs",
+  "version": "1.0.0",
+  "description": "MagicMirror² module displaying near-real-time NASA Earthdata GIBS satellite imagery.",
+  "main": "MMM-EarthdataGIBS.js",
+  "keywords": [
+    "MagicMirror",
+    "NASA",
+    "Earthdata",
+    "GIBS",
+    "Satellite"
+  ],
+  "license": "MIT"
+}
